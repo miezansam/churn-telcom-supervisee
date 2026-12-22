@@ -10,6 +10,7 @@ Un opérateur télécom perd des clients et s'en rend compte trop tard. Dans ce 
 - pandas et NumPy pour les données, matplotlib et seaborn pour les graphiques
 - scikit-learn et XGBoost pour les modèles
 - Git et GitHub pour suivre l'avancement partie par partie
+- scikit-learn, imbalanced-learn et XGBoost pour les modèles
 
 ## Avancement
 
