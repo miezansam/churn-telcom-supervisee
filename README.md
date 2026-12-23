@@ -20,7 +20,7 @@ Un opérateur télécom perd des clients et s'en rend compte trop tard. Dans ce 
 - [x] Partie C : prétraitement
 - [x] Partie D : séparation des données
 - [x] Partie E : modélisation
-- [ ] Partie F : évaluation
+- [x] Partie F : évaluation
 - [ ] Partie G : optimisation
 - [ ] Partie H : sauvegarde et déploiement
 - [ ] Rapport technique
