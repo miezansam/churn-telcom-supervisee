@@ -89,7 +89,7 @@ Les variables qui comptent le plus pour le modèle sont l'ancienneté, le type d
 
 ## Organisation du dépôt
 
-- `notebooks/churn_telcom.ipynb` : le notebook, de la partie A à la partie H
-- `requirements.txt` : bibliothèques et versions utilisées
 - `models/modele_churn.joblib` : le modèle final sauvegardé, avec son seuil de décision
-- `rapport/` : le rapport technique au format PDF
+- `notebooks/churn_telcom.ipynb` : le notebook, de la partie A à la partie H
+- `rapport/` : le rapport technique au format pdf
+- `requirements.txt` : bibliothèques et versions utilisées
